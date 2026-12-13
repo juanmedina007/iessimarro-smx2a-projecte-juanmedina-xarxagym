@@ -36,7 +36,7 @@ Per a la partida principal d'equipament informàtic (el servidor central encarre
 | :--- | :--- | :--- |
 | **Proveïdor** | PcComponentes | Marketplace genèric (importació) |
 | **Preu (sense IVA)** | 389,00 € | 219,00 € |
-| **Garantia i suport** | 3 anys de garantia oficial a Espanya i substitució en 24-48 h | 1FH any de garantia limitada sense suport tècnic directe |
+| **Garantia i suport** | 3 anys de garantia oficial a Espanya i substitució en 24-48 h | 1 any de garantia limitada sense suport tècnic directe |
 | **Termini d'entrega** | 24-48 hores laborables | Entre 10 i 15 dies laborables |
 | **Capacitat d'ampliació** | Ampliable fins a 32 GB RAM i segon disc per a còpies locals | RAM soldada sense possibilitat d'ampliació |
 
