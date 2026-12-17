@@ -1,15 +1,15 @@
-# 2. Objectius i indicadors
+﻿# 2. Objectius i indicadors
 
 ## Objectiu general
 
-Dissenyar i planificar la infraestructura de xarxa segmentada i els serveis centrals per al nou centre esportiu XarxaGym, garantint la connectivitat interna per àrees, l'accés segur a Internet, la gestió d'usuaris i recursos, l'allotjament del portal web corporatiu i les mesures de seguretat i còpies de seguretat.
+Definir, dissenyar i documentar una infraestructura tècnica completa, segura i mantenible per al projecte **XarxaGym** que responga als requeriments funcionals, operatius i normatius del centre.
 
 ## Objectius específics i indicadors de compliment
 
 | Codi | Objectiu específic | Indicador de compliment |
 | :--- | :--- | :--- |
-| OE1 | Dissenyar l'esquema d'adreçament IPv4 segmentat per als departaments d'administració, recepció, sala i convidats. | Esquema IPv4 complet amb subxarxes definides per a les 4 àrees i validat en el disseny de xarxa. |
-| OE2 | Implementar i configurar un servidor DHCP per a l'assignació dinàmica d'adreces IP als equips clients. | Servidor DHCP configurat i provat assignant adreces IP i paràmetres de xarxa dins dels rangs previstos. |
-| OE3 | Desplegar un servidor DNS intern per a la resolució de noms dels serveis locals del gimnàs. | Resolució directa i inversa (PTR) verificada per als noms interns dels serveis de XarxaGym. |
-| OE4 | Configurar un servidor web Apache/Nginx per allotjar la pàgina web corporativa de XarxaGym. | Portal web corporatiu accessible des de la xarxa amb continguts d'horaris, tarifes i contacte sense errors HTTP. |
-| OE5 | Aplicar polítiques de seguretat bàsiques mitjançant tallafocs i còpies de seguretat periòdiques. | Regles de tallafocs restrictives actives i tasca automatitzada de còpia de seguretat configurada i verificada. |
+| OE1 | Dissenyar la topologia de xarxa i el pla d'adreçament IP del centre amb segmentació clara entre administració, serveis i usuaris | 100% de subxarxes, equips i esquemes lògics i de planta definits i documentats |
+| OE2 | Configurar els serveis de xarxa i del sistema operatiu amb gestió d'usuaris i permisos segons el principi de menor privilegi | 100% dels serveis i polítiques d'accés configurats i verificats en el pla de proves |
+| OE3 | Implementar mesures de seguretat perimetral, control d'accés i còpies de seguretat automatitzades per protegir el sistema | 100% de regles de tallafocs, còpies programades i procediments de recuperació definits |
+| OE4 | Desplegar i documentar el portal web del projecte XarxaGym amb accés funcional i coherència amb l'arquitectura prevista | Portal web operatiu i validat en les proves corresponents als requeriments associats |
+| OE5 | Elaborar la planificació, el pressupost desglossat i la memòria tècnica completa amb traçabilitat a GitHub | Memòria completa amb apartats 1 a 13, pressupost amb IVA i etiquetes de lliurament publicades |
