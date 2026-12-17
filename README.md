@@ -25,3 +25,5 @@ configuracio/ configuracions tècniques (quan s'execute el projecte)
 | 4 Cronograma | [cronograma.md](documents/cronograma.md) | Lliurada |
 | 5 Metodologia | [metodologia.md](documents/metodologia.md) | Lliurada |
 | 6 Avaluació | [memoria/](documents/memoria/) | Lliurada |
+
+| 6 | Mem�ria | [documents/memoria/](documents/memoria/) | Lliurada |
