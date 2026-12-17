@@ -1,1 +1,5 @@
-# 0. Resum i paraules clau
+﻿# Resum (Abstract)
+
+El projecte **XarxaGym** aborda la necessitat de dissenyar, estructurar i documentar una infraestructura informàtica, de xarxa, de seguretat i de serveis web completa i mantenible per a un centre esportiu i gimnàs. Davant la manca d'una arquitectura unificada, es planteja una solució basada en la segmentació de xarxa mitjançant tres VLAN (Gestió, Serveis i Administració i WiFi Socis), suportada per un encaminador/tallafocs GW-01, un commutador gestionable SW-01, dos punts d'accés WiFi 6 (AP-01 i AP-02), protecció elèctrica SAI-01 i un servidor central SRV-XARXAGYM sobre Ubuntu Server 24.04 LTS que allotja els serveis DHCP, DNS intern, portal web corporatiu Nginx i còpies de seguretat automatitzades. La gestió del projecte s'ha dut a terme mitjançant Git, GitHub Issues, tauler Kanban i simulació de tres rols tècnics, elaborant el pressupost detallat (2.071,74 € IVA inclòs), els plànols de planta i lògic i el pla de proves. Atès que l'abast arriba fins a la fase p4-fase6 sense execució física, la implantació i validació es documenten en mode previsió, deixant la memòria tècnica preparada per a la seva execució segura.
+
+**Paraules clau:** XarxaGym, segmentació VLAN, administració de sistemes, seguretat perimetral, documentació tècnica.
