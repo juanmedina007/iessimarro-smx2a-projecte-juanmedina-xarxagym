@@ -1,0 +1,41 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <text x="30" y="38" font-family="Arial" font-size="18" font-weight="bold">ESQUEMA LÒGIC DE XARXA I ADREÇAMENT · XARXAGYM</text>
+  <!-- ISP -->
+  <rect x="370" y="65" width="160" height="45" rx="8" fill="#e5e7eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="405" y="92" font-family="Arial" font-size="13" font-weight="bold">ISP / Internet (WAN)</text>
+  <line x1="450" y1="110" x2="450" y2="145" stroke="#111827" stroke-width="2"/>
+  <!-- GW-01 -->
+  <rect x="330" y="145" width="240" height="55" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="355" y="168" font-family="Arial" font-size="13" font-weight="bold">GW-01 · TP-Link ER605</text>
+  <text x="345" y="188" font-family="Arial" font-size="11">VLAN10 .10.1 | VLAN20 .20.1 | VLAN30 .30.1</text>
+  <line x1="450" y1="200" x2="450" y2="235" stroke="#111827" stroke-width="2"/>
+  <!-- SW-01 -->
+  <rect x="310" y="235" width="280" height="55" rx="6" fill="#e0e7ff" stroke="#4338ca" stroke-width="2"/>
+  <text x="330" y="258" font-family="Arial" font-size="13" font-weight="bold">SW-01 · TP-Link TL-SG1016DE</text>
+  <text x="355" y="278" font-family="Arial" font-size="11">IP Gestió (VLAN 10): 192.168.10.2/24</text>
+  <!-- Branques -->
+  <line x1="450" y1="290" x2="170" y2="345" stroke="#111827" stroke-width="2"/>
+  <line x1="450" y1="290" x2="450" y2="345" stroke="#111827" stroke-width="2"/>
+  <line x1="450" y1="290" x2="730" y2="345" stroke="#111827" stroke-width="2"/>
+  <!-- SRV -->
+  <rect x="50" y="345" width="240" height="75" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="65" y="368" font-family="Arial" font-size="12" font-weight="bold">SRV-XARXAGYM (VLAN 20)</text>
+  <text x="65" y="386" font-family="Arial" font-size="11">IP: 192.168.20.10/24</text>
+  <text x="65" y="404" font-family="Arial" font-size="11">Serveis: DHCP, DNS, Web Nginx, Backups</text>
+  <!-- Recepció -->
+  <rect x="330" y="345" width="240" height="75" rx="6" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+  <text x="350" y="368" font-family="Arial" font-size="12" font-weight="bold">Recepció / Administració (VLAN 20)</text>
+  <text x="350" y="386" font-family="Arial" font-size="11">Subxarxa: 192.168.20.0/24</text>
+  <text x="350" y="404" font-family="Arial" font-size="11">PC-REC-01 / PC-REC-02 (DHCP)</text>
+  <!-- APs -->
+  <rect x="610" y="345" width="240" height="75" rx="6" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+  <text x="625" y="368" font-family="Arial" font-size="12" font-weight="bold">AP-01 (.10.3) i AP-02 (.10.4)</text>
+  <text x="625" y="386" font-family="Arial" font-size="11">SSID XarxaGym-Admin (VLAN 20)</text>
+  <text x="625" y="404" font-family="Arial" font-size="11">SSID XarxaGym-Socis (VLAN 30: .30.0/24)</text>
+  <!-- Llegenda -->
+  <rect x="50" y="440" width="800" height="55" fill="#f9fafb" stroke="#111827" stroke-width="1"/>
+  <text x="65" y="462" font-family="Arial" font-size="11" font-weight="bold">Llegenda d'adreçament:</text>
+  <text x="210" y="462" font-family="Arial" font-size="11">VLAN 10 Gestió (192.168.10.0/24) · VLAN 20 Serveis/Admin (192.168.20.0/24) · VLAN 30 Socis (192.168.30.0/24)</text>
+  <text x="65" y="482" font-family="Arial" font-size="11">Autor: Juan Medina Sanchis · 2n SMX · Projecte XarxaGym · Esquema Lògic 02</text>
+</svg>
